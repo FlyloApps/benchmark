@@ -1,5 +1,5 @@
 # Homebrew formula for iospec-bench, filled in by scripts/homebrew-formula.sh from this template.
-# The filled copy goes to the IOSpec/homebrew-tap repo as Formula/iospec-bench.rb (docs/dev/release.md,
+# The filled copy goes to the FlyloApps/benchmark repo as Formula/iospec-bench.rb (docs/dev/release.md,
 # "Release the CLI"). Change this template, not the tap's copy.
 class IospecBench < Formula
   desc "Speed test for local Ollama models on Apple silicon Macs"

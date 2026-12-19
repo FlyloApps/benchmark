@@ -3,7 +3,7 @@
 A speed test for local models on Apple silicon Macs. It times a model you already have in Ollama and tells you whether anything on the Mac (swap, heat, another model, low power mode) could have changed the numbers.
 
 ```sh
-brew tap IOSpec/benchmark https://github.com/IOSpec/benchmark
+brew tap FlyloApps/benchmark https://github.com/FlyloApps/benchmark
 brew install iospec-bench
 ```
 
